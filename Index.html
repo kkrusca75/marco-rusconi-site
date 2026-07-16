@@ -1,0 +1,52 @@
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    opacity: 0;
+    animation: fadeUp 0.9s ease-out forwards;
+  }
+  p {
+    margin-top: 0.75rem;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #b7b9bd;
+    opacity: 0;
+    animation: fadeUp 0.9s ease-out 0.25s forwards;
+  }
+  .accent {
+    color: var(--accent);
+  }
+  .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-right: 8px;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.6; }
+  }
+  footer {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #666;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Marco <span class="accent">Rusconi</span></h1>
+    <p><span class="dot"></span>Site under construction — more coming soon.</p>
+  </div>
+  <footer>marco-rusconi.net</footer>
+</body>
+</html>
